@@ -1,0 +1,5 @@
+{
+  "name": "IT Asset Management Dashboard",
+  "description": "Internal IT Asset Management System for tracking hardware, assignments, and inventory.",
+  "requestFramePermissions": []
+}
